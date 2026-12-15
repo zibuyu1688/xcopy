@@ -1,0 +1,404 @@
+{
+  "checking": {
+    "message": "Checking tab"
+  },
+  "copy_export": {
+    "message": "Copy & Export"
+  },
+  "initial_detail": {
+    "message": "Copy full posts, images, and links on X."
+  },
+  "open_x": {
+    "message": "Open X"
+  },
+  "collection_mode": {
+    "message": "Collection mode"
+  },
+  "scroll_end": {
+    "message": "Scroll to the end"
+  },
+  "currently_loaded": {
+    "message": "Loaded content only"
+  },
+  "scroll_fixed": {
+    "message": "Set scroll count"
+  },
+  "scroll_count": {
+    "message": "Scroll count"
+  },
+  "date_range": {
+    "message": "Date range"
+  },
+  "all_time": {
+    "message": "All"
+  },
+  "one_day": {
+    "message": "1 day"
+  },
+  "seven_days": {
+    "message": "7 days"
+  },
+  "fifteen_days": {
+    "message": "15 days"
+  },
+  "thirty_days": {
+    "message": "30 days"
+  },
+  "start": {
+    "message": "Start collecting"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "results": {
+    "message": "Results"
+  },
+  "clear": {
+    "message": "Clear results"
+  },
+  "excel_download": {
+    "message": "Download Excel"
+  },
+  "json_download": {
+    "message": "Download JSON"
+  },
+  "json_copy": {
+    "message": "Copy JSON"
+  },
+  "preview": {
+    "message": "Preview"
+  },
+  "copy_tip": {
+    "message": "Copy full text and images below each post."
+  },
+  "author_blog": {
+    "message": "Author blog"
+  },
+  "author_x": {
+    "message": "Author on X"
+  },
+  "posts": {
+    "message": "Posts"
+  },
+  "replies": {
+    "message": "Replies"
+  },
+  "media": {
+    "message": "Media"
+  },
+  "likes": {
+    "message": "Likes"
+  },
+  "articles": {
+    "message": "Articles"
+  },
+  "loaded_done": {
+    "message": "Collected loaded content"
+  },
+  "no_more": {
+    "message": "X did not load more content"
+  },
+  "scroll_done": {
+    "message": "Reached the selected scroll count"
+  },
+  "date_done": {
+    "message": "Reached the selected date range"
+  },
+  "stopped": {
+    "message": "Collection stopped"
+  },
+  "page_changed": {
+    "message": "Page changed. Collected results are available."
+  },
+  "interrupted": {
+    "message": "Collection interrupted. Collected results are available."
+  },
+  "profile_only": {
+    "message": "Profile saved. No posts to preview."
+  },
+  "no_preview": {
+    "message": "No content to preview."
+  },
+  "view_original": {
+    "message": "View on X"
+  },
+  "incomplete": {
+    "message": "Incomplete text"
+  },
+  "current_posts": {
+    "message": "Posts on this page"
+  },
+  "status_error": {
+    "message": "Could not read the collection status. Refresh the X page and try again."
+  },
+  "connected": {
+    "message": "Connected to X"
+  },
+  "disconnected": {
+    "message": "Waiting for X"
+  },
+  "bulk": {
+    "message": "Bulk collection"
+  },
+  "open_help": {
+    "message": "Open X to copy a post or collect in bulk. Already on X? Refresh the page."
+  },
+  "display_name": {
+    "message": "Display name"
+  },
+  "handle": {
+    "message": "Handle"
+  },
+  "profile": {
+    "message": "Profile"
+  },
+  "bio": {
+    "message": "Bio"
+  },
+  "location": {
+    "message": "Location"
+  },
+  "website": {
+    "message": "Website"
+  },
+  "joined": {
+    "message": "Joined"
+  },
+  "following": {
+    "message": "Following"
+  },
+  "followers": {
+    "message": "Followers"
+  },
+  "avatar": {
+    "message": "Avatar"
+  },
+  "banner": {
+    "message": "Banner"
+  },
+  "post_id": {
+    "message": "Post ID"
+  },
+  "author": {
+    "message": "Author"
+  },
+  "published": {
+    "message": "Published"
+  },
+  "page_time": {
+    "message": "Displayed time"
+  },
+  "body": {
+    "message": "Text"
+  },
+  "body_complete": {
+    "message": "Text complete"
+  },
+  "body_links": {
+    "message": "Links"
+  },
+  "reposts": {
+    "message": "Reposts"
+  },
+  "post_likes": {
+    "message": "Likes"
+  },
+  "bookmarks": {
+    "message": "Bookmarks"
+  },
+  "views": {
+    "message": "Views"
+  },
+  "media_links": {
+    "message": "Media URLs"
+  },
+  "post_link": {
+    "message": "Post URL"
+  },
+  "article_id": {
+    "message": "Article ID"
+  },
+  "article_title": {
+    "message": "Title"
+  },
+  "reading_time": {
+    "message": "Reading time"
+  },
+  "full_text": {
+    "message": "Full text"
+  },
+  "full_text_complete": {
+    "message": "Full text available"
+  },
+  "article_images": {
+    "message": "Article images"
+  },
+  "article_link": {
+    "message": "Article URL"
+  },
+  "yes": {
+    "message": "Yes"
+  },
+  "no": {
+    "message": "No"
+  },
+  "source": {
+    "message": "Source"
+  },
+  "collected_at": {
+    "message": "Collected at"
+  },
+  "no_result": {
+    "message": "No results to export"
+  },
+  "json_copied": {
+    "message": "JSON copied"
+  },
+  "downloading": {
+    "message": "Download started"
+  },
+  "download_error": {
+    "message": "Export failed. Try again."
+  },
+  "start_error": {
+    "message": "Could not start collection. Refresh X and try again."
+  },
+  "stop_error": {
+    "message": "Could not stop collection. Return to the original X tab."
+  },
+  "cleared": {
+    "message": "Results cleared"
+  },
+  "fallback_article": {
+    "message": "Article"
+  },
+  "fallback_post": {
+    "message": "Post"
+  },
+  "article_count": {
+    "message": "Articles: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "post_count": {
+    "message": "Posts: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "profile_scope": {
+    "message": "@$arg1$: $arg2$ and profile",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "last_days": {
+    "message": "Last $arg1$ days",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "last_day": {
+    "message": "Last 1 day"
+  },
+  "fetching_articles": {
+    "message": "Found $arg1$ articles. Reading full text: $arg2$/$arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "collected": {
+    "message": "Collected: $arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finished": {
+    "message": "$arg1$ ($arg2$)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "all_dates": {
+    "message": "All time"
+  },
+  "teaser": {
+    "message": "Summary"
+  },
+  "extension_description": {
+    "message": "Copy X posts and export profiles, posts, and full articles."
+  },
+  "copying_images": {
+    "message": "Copying images…"
+  },
+  "copying": {
+    "message": "Copying…"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "copied_images": {
+    "message": "Copied text and $arg1$ image(s)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copied_image_links": {
+    "message": "Copied text and $arg1$ image link(s)",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_error": {
+    "message": "Copy failed. Click to retry"
+  },
+  "copy_full": {
+    "message": "Copy full text"
+  },
+  "open_post": {
+    "message": "Open the post to copy"
+  },
+  "waiting_expansion": {
+    "message": "Expanding post…"
+  },
+  "empty_body": {
+    "message": "No text"
+  },
+  "copy_full_images": {
+    "message": "Copy full text and images"
+  },
+  "document_language": {
+    "message": "en"
+  }
+}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>x copy</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header class="page-status" aria-live="polite" data-state="checking">
+    <div class="identity">
+      <div class="wordmark">
+        <img src="icons/icon-128.png" width="32" height="32" alt="">
+        <h1>x copy</h1>
+      </div>
+      <div class="connection">
+        <span class="indicator" aria-hidden="true"></span>
+        <span id="status-title" data-i18n="checking">检查页面中</span>
+      </div>
+    </div>
+    <div class="banner">
+      <div>
+        <h2 id="export-title" data-i18n="copy_export">复制与导出</h2>
+        <p id="export-scope" hidden></p>
+        <p id="status-detail" data-i18n="initial_detail">在 X 上复制全文、图片和完整链接。</p>
+      </div>
+      <svg viewBox="0 0 120 100" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <g transform="rotate(13 64 50)">
+          <rect x="34" y="13" width="70" height="59" rx="9" fill="#86baff" stroke="#497ee8"/>
+          <path d="M44 23h50" stroke="#cce6ff" stroke-width="4"/>
+        </g>
+        <g transform="rotate(-9 55 52)">
+          <rect x="16" y="25" width="78" height="58" rx="10" fill="#2359ce" opacity=".18"/>
+          <rect x="16" y="21" width="78" height="58" rx="10" fill="white" stroke="#3269e1" stroke-width="1.6"/>
+          <circle cx="33" cy="37" r="7" fill="#2a63ec"/>
+          <path d="M47 35h23" stroke="#234599" stroke-width="4"/>
+          <path d="M47 42h13M28 54h53M28 61h40M28 68h22" stroke="#a4c5ff" stroke-width="3"/>
+        </g>
+        <path d="M71 54l9 35 7-10 10 12 7-6-11-12 12-4Z" fill="#194ede" stroke="white" stroke-width="2.3"/>
+        <path d="M10 18l7 4m3-14 3 8m85 27v10m-5-5h10" stroke="#427bf3" stroke-width="2"/>
+      </svg>
+    </div>
+  </header>
+  <main>
+    <a class="open-x primary" href="https://x.com/home" target="_blank" rel="noopener noreferrer" hidden>
+      <span data-i18n="open_x">打开 X</span> <span class="external" aria-hidden="true"></span>
+    </a>
+    <section class="export-panel" aria-labelledby="export-title" hidden>
+      <div class="settings">
+        <label class="export-range">
+          <span data-i18n="collection_mode">采集范围</span>
+          <span class="select-wrap">
+            <select id="export-range">
+              <option value="all" data-i18n="scroll_end">滚动到末尾</option>
+              <option value="loaded" data-i18n="currently_loaded">仅已加载的内容</option>
+              <option value="count" data-i18n="scroll_fixed">滚动指定次数</option>
+            </select>
+          </span>
+        </label>
+        <label class="export-range" id="export-count-row" hidden>
+          <span data-i18n="scroll_count">滚动次数</span>
+          <input id="export-count" type="number" min="1" max="200" step="1" value="5">
+        </label>
+        <form id="export-days">
+          <fieldset>
+            <legend data-i18n="date_range">时间范围</legend>
+            <div class="periods">
+              <label><input type="radio" name="days" value="0" checked><span data-i18n="all_time">全部</span></label>
+              <label><input type="radio" name="days" value="1"><span data-i18n="one_day">1 天</span></label>
+              <label><input type="radio" name="days" value="7"><span data-i18n="seven_days">7 天</span></label>
+              <label><input type="radio" name="days" value="15"><span data-i18n="fifteen_days">15 天</span></label>
+              <label><input type="radio" name="days" value="30"><span data-i18n="thirty_days">30 天</span></label>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+      <button type="button" id="export-start" class="primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span data-i18n="start">开始采集</span></button>
+      <button type="button" id="export-stop" class="secondary" hidden data-i18n="stop">停止采集</button>
+      <p id="export-progress" role="status" hidden></p>
+    </section>
+
+    <section class="preview-panel" aria-labelledby="preview-title" hidden>
+      <div class="result-heading">
+        <h2 id="preview-title"><span data-i18n="results">采集结果</span> <span id="preview-count"></span></h2>
+        <button type="button" id="clear-result" class="text-button" data-i18n="clear">清空结果</button>
+      </div>
+      <p id="preview-source" hidden></p>
+      <div class="downloads">
+        <button type="button" id="export-excel" class="secondary" data-i18n="excel_download">下载 Excel</button>
+        <button type="button" id="export-json" class="secondary" data-i18n="json_download">下载 JSON</button>
+        <button type="button" id="copy-json" class="secondary" data-i18n="json_copy">复制 JSON</button>
+      </div>
+      <p id="result-feedback" role="status" hidden></p>
+      <details class="result-preview">
+        <summary data-i18n="preview">预览内容</summary>
+        <ul class="preview-list" id="preview-body" aria-label="内容预览" data-i18n-label="preview"></ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <span id="copy-tip" data-i18n="copy_tip">在帖子下方可直接复制全文和图片</span>
+    <div class="author-links">
+      <a class="blog-link" href="https://scys.ai/" target="_blank" rel="noopener noreferrer" data-i18n-label="author_blog">
+        <span class="blog-domain">scys.ai <span class="external" aria-hidden="true"></span></span>
+      </a>
+      <a class="blog-link" href="https://x.com/SigmundZhou" target="_blank" rel="noopener noreferrer" data-i18n-label="author_x">
+        <span class="blog-domain">@SigmundZhou <span class="external" aria-hidden="true"></span></span>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>

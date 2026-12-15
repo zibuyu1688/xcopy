@@ -1,0 +1,404 @@
+{
+  "checking": {
+    "message": "检查页面中"
+  },
+  "copy_export": {
+    "message": "复制与导出"
+  },
+  "initial_detail": {
+    "message": "在 X 上复制全文、图片和完整链接。"
+  },
+  "open_x": {
+    "message": "打开 X"
+  },
+  "collection_mode": {
+    "message": "采集范围"
+  },
+  "scroll_end": {
+    "message": "滚动到末尾"
+  },
+  "currently_loaded": {
+    "message": "仅已加载的内容"
+  },
+  "scroll_fixed": {
+    "message": "滚动指定次数"
+  },
+  "scroll_count": {
+    "message": "滚动次数"
+  },
+  "date_range": {
+    "message": "时间范围"
+  },
+  "all_time": {
+    "message": "全部"
+  },
+  "one_day": {
+    "message": "1 天"
+  },
+  "seven_days": {
+    "message": "7 天"
+  },
+  "fifteen_days": {
+    "message": "15 天"
+  },
+  "thirty_days": {
+    "message": "30 天"
+  },
+  "start": {
+    "message": "开始采集"
+  },
+  "stop": {
+    "message": "停止采集"
+  },
+  "results": {
+    "message": "采集结果"
+  },
+  "clear": {
+    "message": "清空结果"
+  },
+  "excel_download": {
+    "message": "下载 Excel"
+  },
+  "json_download": {
+    "message": "下载 JSON"
+  },
+  "json_copy": {
+    "message": "复制 JSON"
+  },
+  "preview": {
+    "message": "预览内容"
+  },
+  "copy_tip": {
+    "message": "在帖子下方可直接复制全文和图片"
+  },
+  "author_blog": {
+    "message": "作者博客"
+  },
+  "author_x": {
+    "message": "作者 X 账号"
+  },
+  "posts": {
+    "message": "帖子"
+  },
+  "replies": {
+    "message": "回复"
+  },
+  "media": {
+    "message": "媒体"
+  },
+  "likes": {
+    "message": "喜欢"
+  },
+  "articles": {
+    "message": "文章"
+  },
+  "loaded_done": {
+    "message": "已采集当前加载内容"
+  },
+  "no_more": {
+    "message": "X 暂无更多内容加载"
+  },
+  "scroll_done": {
+    "message": "已滚动指定次数"
+  },
+  "date_done": {
+    "message": "已到达指定时间范围"
+  },
+  "stopped": {
+    "message": "已停止采集"
+  },
+  "page_changed": {
+    "message": "页面已切换，已保留采集结果"
+  },
+  "interrupted": {
+    "message": "采集中断，已保留采集结果"
+  },
+  "profile_only": {
+    "message": "已采集主页资料，当前没有可预览的内容。"
+  },
+  "no_preview": {
+    "message": "暂无可预览的内容。"
+  },
+  "view_original": {
+    "message": "查看原文"
+  },
+  "incomplete": {
+    "message": "正文未完整"
+  },
+  "current_posts": {
+    "message": "当前页面的帖子"
+  },
+  "status_error": {
+    "message": "无法读取采集状态。请刷新 X 页面后重试。"
+  },
+  "connected": {
+    "message": "X 已连接"
+  },
+  "disconnected": {
+    "message": "等待连接"
+  },
+  "bulk": {
+    "message": "批量采集"
+  },
+  "open_help": {
+    "message": "打开 X，复制单条帖子或批量导出。已打开？请刷新 X 页面。"
+  },
+  "display_name": {
+    "message": "昵称"
+  },
+  "handle": {
+    "message": "账号"
+  },
+  "profile": {
+    "message": "主页"
+  },
+  "bio": {
+    "message": "简介"
+  },
+  "location": {
+    "message": "位置"
+  },
+  "website": {
+    "message": "网站"
+  },
+  "joined": {
+    "message": "加入时间"
+  },
+  "following": {
+    "message": "关注"
+  },
+  "followers": {
+    "message": "粉丝"
+  },
+  "avatar": {
+    "message": "头像"
+  },
+  "banner": {
+    "message": "背景图"
+  },
+  "post_id": {
+    "message": "帖子 ID"
+  },
+  "author": {
+    "message": "作者"
+  },
+  "published": {
+    "message": "发布时间"
+  },
+  "page_time": {
+    "message": "页面时间"
+  },
+  "body": {
+    "message": "正文"
+  },
+  "body_complete": {
+    "message": "正文完整"
+  },
+  "body_links": {
+    "message": "正文链接"
+  },
+  "reposts": {
+    "message": "转发"
+  },
+  "post_likes": {
+    "message": "点赞"
+  },
+  "bookmarks": {
+    "message": "收藏"
+  },
+  "views": {
+    "message": "浏览"
+  },
+  "media_links": {
+    "message": "媒体链接"
+  },
+  "post_link": {
+    "message": "帖子链接"
+  },
+  "article_id": {
+    "message": "文章 ID"
+  },
+  "article_title": {
+    "message": "标题"
+  },
+  "reading_time": {
+    "message": "阅读时间"
+  },
+  "full_text": {
+    "message": "全文"
+  },
+  "full_text_complete": {
+    "message": "全文完整"
+  },
+  "article_images": {
+    "message": "文章图片"
+  },
+  "article_link": {
+    "message": "文章链接"
+  },
+  "yes": {
+    "message": "是"
+  },
+  "no": {
+    "message": "否"
+  },
+  "source": {
+    "message": "来源"
+  },
+  "collected_at": {
+    "message": "采集时间"
+  },
+  "no_result": {
+    "message": "暂无可导出的结果"
+  },
+  "json_copied": {
+    "message": "已复制 JSON"
+  },
+  "downloading": {
+    "message": "已开始下载"
+  },
+  "download_error": {
+    "message": "导出失败，请重试。"
+  },
+  "start_error": {
+    "message": "无法开始采集。请刷新 X 页面后重试。"
+  },
+  "stop_error": {
+    "message": "无法停止采集。请切回原来的 X 标签页。"
+  },
+  "cleared": {
+    "message": "已清空采集结果"
+  },
+  "fallback_article": {
+    "message": "文章"
+  },
+  "fallback_post": {
+    "message": "帖子"
+  },
+  "article_count": {
+    "message": "$arg1$ 篇",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "post_count": {
+    "message": "$arg1$ 条",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "profile_scope": {
+    "message": "@$arg1$ 的$arg2$和主页资料",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "last_days": {
+    "message": "最近 $arg1$ 天",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "last_day": {
+    "message": "最近 1 天"
+  },
+  "fetching_articles": {
+    "message": "已找到 $arg1$ 篇文章，正在抓取正文 $arg2$/$arg3$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      },
+      "arg3": {
+        "content": "$3"
+      }
+    }
+  },
+  "collected": {
+    "message": "已采集：$arg1$",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "finished": {
+    "message": "$arg1$（$arg2$）",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      },
+      "arg2": {
+        "content": "$2"
+      }
+    }
+  },
+  "all_dates": {
+    "message": "全部时间"
+  },
+  "teaser": {
+    "message": "简介"
+  },
+  "extension_description": {
+    "message": "一键复制 X 单条推文，批量导出博主资料、帖子与文章全文。"
+  },
+  "copying_images": {
+    "message": "正在复制图片…"
+  },
+  "copying": {
+    "message": "复制中…"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "copied_images": {
+    "message": "已复制文字+$arg1$张图",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copied_image_links": {
+    "message": "已复制文字+$arg1$张图链接",
+    "placeholders": {
+      "arg1": {
+        "content": "$1"
+      }
+    }
+  },
+  "copy_error": {
+    "message": "复制失败，点击重试"
+  },
+  "copy_full": {
+    "message": "复制全文"
+  },
+  "open_post": {
+    "message": "打开帖子后可复制"
+  },
+  "waiting_expansion": {
+    "message": "等待全文展开"
+  },
+  "empty_body": {
+    "message": "暂无正文"
+  },
+  "copy_full_images": {
+    "message": "复制全文和图片"
+  },
+  "document_language": {
+    "message": "zh-CN"
+  }
+}
