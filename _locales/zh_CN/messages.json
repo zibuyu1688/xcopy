@@ -69,7 +69,7 @@
     "message": "预览内容"
   },
   "copy_tip": {
-    "message": "在帖子下方可直接复制全文和图片"
+    "message": "在帖子下方可复制全文和图片（视频只复制地址），或生成 AI 回复。长文 Article 会复制标题与正文。"
   },
   "author_blog": {
     "message": "作者博客"
@@ -400,5 +400,95 @@
   },
   "document_language": {
     "message": "zh-CN"
+  },
+  "ai_reply": {
+    "message": "AI 回复"
+  },
+  "ai_reply_generating": {
+    "message": "生成回复中…"
+  },
+  "ai_reply_error": {
+    "message": "生成失败，点击重试"
+  },
+  "ai_reply_need_settings": {
+    "message": "请先在设置中填写 API Key"
+  },
+  "ai_reply_empty": {
+    "message": "未生成可用回复"
+  },
+  "ai_reply_pick": {
+    "message": "选择一条回复"
+  },
+  "ai_reply_copied": {
+    "message": "已复制"
+  },
+  "ai_reply_filled": {
+    "message": "已填入回复框"
+  },
+  "ai_reply_copied_only": {
+    "message": "已复制（未能打开回复框）"
+  },
+  "ai_reply_close": {
+    "message": "关闭"
+  },
+  "ai_reply_open_settings": {
+    "message": "打开设置"
+  },
+  "ai_settings_title": {
+    "message": "AI 回复设置"
+  },
+  "ai_settings_lead": {
+    "message": "选择模型服务商并填写 API Key。密钥只保存在本机，不会上传。"
+  },
+  "ai_provider": {
+    "message": "服务商"
+  },
+  "ai_api_key": {
+    "message": "API Key"
+  },
+  "ai_base_url": {
+    "message": "接口地址"
+  },
+  "ai_model": {
+    "message": "模型"
+  },
+  "ai_get_key": {
+    "message": "获取 API Key"
+  },
+  "ai_save": {
+    "message": "保存"
+  },
+  "ai_saved": {
+    "message": "已保存"
+  },
+  "ai_save_error": {
+    "message": "保存失败"
+  },
+  "open_ai_settings": {
+    "message": "AI 回复设置"
+  },
+  "copied_videos": {
+    "message": "已复制文字+$arg1$个视频地址",
+    "description": "Copied text and video URLs",
+    "placeholders": {
+      "arg1": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "copied_images_videos": {
+    "message": "已复制文字+$arg1$张图+$arg2$个视频地址",
+    "description": "Copied text, images, and video URLs",
+    "placeholders": {
+      "arg1": {
+        "content": "$1",
+        "example": "3"
+      },
+      "arg2": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
   }
 }

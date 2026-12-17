@@ -49,3 +49,141 @@
 .xcopy-post-button:hover:enabled::before { background: #3982f6 }
 .xcopy-post-button[data-feedback="success"]::before { background: #10ad82 }
 .xcopy-post-button[data-feedback="error"]::before { background: #ef545e }
+
+.xcopy-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+
+.xcopy-actions .xcopy-post-button,
+.xcopy-actions .xcopy-ai-button {
+  margin: 0;
+}
+
+.xcopy-ai-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+  color: inherit;
+  font: inherit;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.4;
+  text-align: start;
+  cursor: pointer;
+}
+
+.xcopy-ai-button::before {
+  content: "";
+  flex: 0 0 14px;
+  height: 14px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.4'%3E%3Cpath d='M3 11.5 6.2 4h3.6L13 11.5M4.6 8.8h6.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='12.2' cy='3.2' r='1.1' fill='black' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.xcopy-ai-button[data-feedback="success"]::before {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 8 3.2 3.2L13 4.8' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.xcopy-ai-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.xcopy-ai-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.xcopy-ai-button:hover:enabled,
+.xcopy-ai-button[data-feedback] {
+  background: color-mix(in srgb, currentColor 9%, transparent);
+  border-color: color-mix(in srgb, currentColor 22%, transparent);
+}
+
+.xcopy-ai-button:hover:enabled::before { background: #a855f7; }
+.xcopy-ai-button[data-feedback="success"]::before { background: #10ad82; }
+.xcopy-ai-button[data-feedback="error"]::before { background: #ef545e; }
+
+.xcopy-ai-panel {
+  width: min(100%, 520px);
+  margin: 8px 0 4px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  border-radius: 16px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+  color: inherit;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+}
+
+.xcopy-ai-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.xcopy-ai-panel-close {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.xcopy-ai-panel-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.xcopy-ai-option {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, currentColor 3%, transparent);
+  color: inherit;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: start;
+  white-space: pre-wrap;
+  cursor: pointer;
+}
+
+.xcopy-ai-option:hover {
+  border-color: color-mix(in srgb, currentColor 28%, transparent);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.xcopy-ai-panel-status {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0.8;
+}
+
+.xcopy-ai-panel-status a {
+  color: inherit;
+  font-weight: 600;
+}
+
