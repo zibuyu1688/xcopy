@@ -346,3 +346,8 @@ chrome.storage.local.get([STORAGE_RESULT, STORAGE_COUNT, STORAGE_DAYS]).then((st
 }).catch(() => {});
 
 updateStatus();
+
+document.getElementById('open-ai-settings')?.addEventListener('click', () => {
+  chrome.runtime.openOptionsPage();
+});
+

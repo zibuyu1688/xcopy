@@ -159,3 +159,22 @@ footer { flex-wrap: wrap; padding-bottom: 14px; font-size: 11px }
 .author-links { display: flex; flex-wrap: wrap; gap: 6px 14px }
 .blog-link { flex: none; color: var(--ink); font-weight: 550 }
 .blog-link:hover,.item-link:hover { text-decoration: underline }
+
+.settings-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1d9bf0;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-link:hover {
+  text-decoration: underline;
+}
+

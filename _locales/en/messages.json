@@ -69,7 +69,7 @@
     "message": "Preview"
   },
   "copy_tip": {
-    "message": "Copy full text and images below each post."
+    "message": "Copy full text and images under each post (videos copy as links only), or generate AI replies. X Articles include title and body."
   },
   "author_blog": {
     "message": "Author blog"
@@ -400,5 +400,95 @@
   },
   "document_language": {
     "message": "en"
+  },
+  "ai_reply": {
+    "message": "AI reply"
+  },
+  "ai_reply_generating": {
+    "message": "Generating replies…"
+  },
+  "ai_reply_error": {
+    "message": "Generation failed. Click to retry"
+  },
+  "ai_reply_need_settings": {
+    "message": "Add an API key in Settings first"
+  },
+  "ai_reply_empty": {
+    "message": "No usable replies generated"
+  },
+  "ai_reply_pick": {
+    "message": "Choose a reply"
+  },
+  "ai_reply_copied": {
+    "message": "Copied"
+  },
+  "ai_reply_filled": {
+    "message": "Filled into reply box"
+  },
+  "ai_reply_copied_only": {
+    "message": "Copied (could not open reply box)"
+  },
+  "ai_reply_close": {
+    "message": "Close"
+  },
+  "ai_reply_open_settings": {
+    "message": "Open settings"
+  },
+  "ai_settings_title": {
+    "message": "AI reply settings"
+  },
+  "ai_settings_lead": {
+    "message": "Choose a provider and enter its API key. Keys stay on this machine only."
+  },
+  "ai_provider": {
+    "message": "Provider"
+  },
+  "ai_api_key": {
+    "message": "API Key"
+  },
+  "ai_base_url": {
+    "message": "Base URL"
+  },
+  "ai_model": {
+    "message": "Model"
+  },
+  "ai_get_key": {
+    "message": "Get API Key"
+  },
+  "ai_save": {
+    "message": "Save"
+  },
+  "ai_saved": {
+    "message": "Saved"
+  },
+  "ai_save_error": {
+    "message": "Save failed"
+  },
+  "open_ai_settings": {
+    "message": "AI reply settings"
+  },
+  "copied_videos": {
+    "message": "Copied text and $arg1$ video link(s)",
+    "description": "Copied text and video URLs",
+    "placeholders": {
+      "arg1": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "copied_images_videos": {
+    "message": "Copied text, $arg1$ image(s), and $arg2$ video link(s)",
+    "description": "Copied text, images, and video URLs",
+    "placeholders": {
+      "arg1": {
+        "content": "$1",
+        "example": "3"
+      },
+      "arg2": {
+        "content": "$2",
+        "example": "2"
+      }
+    }
   }
 }

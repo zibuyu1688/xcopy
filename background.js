@@ -1,3 +1,5 @@
+importScripts('ai-providers.js');
+
 // Fetch images with extension privileges so the page's CORS policy cannot block them.
 // Also open X article pages in idle tabs to read the full body that is only rendered
 // after navigation (the profile "Articles" grid only contains teaser cards).
@@ -149,4 +151,68 @@ chrome.runtime.onMessage.addListener((message, sender, reply) => {
     if (items.length) runArticleFetch(items, tabId);
     return false;
   }
+
+  if (message?.type === 'xcopy:ai-reply') {
+    generateAiReplies(message)
+      .then((result) => reply(result))
+      .catch((error) => reply({
+        ok: false,
+        error: String(error?.message || error),
+        needSettings: String(error?.message || '').startsWith('MISSING_API_KEY')
+      }));
+    return true;
+  }
+
+  if (message?.type === 'xcopy:open-options') {
+    chrome.runtime.openOptionsPage()
+      .then(() => reply({ ok: true }))
+      .catch((error) => reply({ ok: false, error: String(error?.message || error) }));
+    return true;
+  }
 });
+
+async function generateAiReplies(message) {
+  const postText = String(message?.text || '').trim();
+  if (!postText) throw new Error('EMPTY_POST');
+
+  const stored = await chrome.storage.local.get('aiReplySettings');
+  const settings = XCopyAI.normalizeAiSettings(stored.aiReplySettings || null);
+  const providerId = settings.activeProvider;
+  const cfg = settings.apiConfigs[providerId] || {};
+  const locale = message?.locale || 'zh_CN';
+  const req = XCopyAI.buildApiRequest(providerId, postText, cfg, locale);
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 60000);
+  let response;
+  try {
+    response = await fetch(req.url, {
+      method: 'POST',
+      headers: req.headers,
+      body: JSON.stringify(req.body),
+      signal: controller.signal,
+      credentials: 'omit'
+    });
+  } finally {
+    clearTimeout(timer);
+  }
+
+  let data = null;
+  const raw = await response.text();
+  try { data = raw ? JSON.parse(raw) : null; } catch { data = { error: raw.slice(0, 300) }; }
+
+  if (!response.ok) {
+    throw new Error(XCopyAI.extractApiError(providerId, data, response.status));
+  }
+
+  const content = XCopyAI.extractApiContent(providerId, data);
+  const replies = XCopyAI.parseReplyOptions(content);
+  if (!replies.length) throw new Error('EMPTY_REPLIES');
+
+  return {
+    ok: true,
+    provider: providerId,
+    model: (cfg.model || (XCopyAI.API_PROVIDERS[providerId] || {}).model || ''),
+    replies
+  };
+}

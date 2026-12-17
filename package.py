@@ -7,7 +7,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
 FILES = (
-    "background.js", "content.css", "content.js", "export-content.js",
+    "ai-providers.js", "background.js", "content.css", "content.js", "export-content.js",
+    "options.css", "options.html", "options.js",
     "popup.css", "popup.html", "popup.js",
     "icons/icon-16.png", "icons/icon-32.png", "icons/icon-48.png", "icons/icon-128.png",
 )

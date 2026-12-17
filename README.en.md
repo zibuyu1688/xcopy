@@ -18,9 +18,17 @@ This extension is provided for learning and discussion only. Follow applicable l
 
 ## Copy a post
 
-Click **Copy full text** or **Copy full text and images** beneath the post. The extension automatically expands inline **Show more** controls and copies full link destinations when X exposes them. If X only exposes a `t.co` URL, the extension copies that link. If **Show more** opens a detail page, open the post before copying.
+Click **Copy full text** or **Copy full text and images** beneath the post. If the post is still collapsed behind **Show more**, the extension first reads the full post text without expanding it. If that full text cannot be read, it expands **Show more** and then copies. It copies full link destinations when X exposes them. If X only exposes a `t.co` URL, the extension copies that link.
 
-Rich-text editors can receive text and images. Plain-text editors receive the post and image URLs.
+Rich-text editors can receive text and embedded images. Plain-text paste keeps the text only (no image URLs). Videos copy as playable URLs when available, otherwise they are skipped. X Articles copy the title, body, images, and video URLs in reading order.
+
+## AI reply
+
+1. Open **AI reply settings** (link at the bottom of the popup, or Extensions → Details → Extension options). Choose ChatGPT / OpenAI, MiniMax, DeepSeek, or Gemini and enter the API key. Keys stay on this machine only.
+2. Click **AI reply** under a post. The extension reads the full post text with the same logic as copy (including Show more) and generates about 3–5 reply options.
+3. Pick one option: it is copied to the clipboard and, when possible, filled into X’s reply composer. It never clicks send, like, follow, or DM.
+
+Defaults: MiniMax `https://api.minimaxi.com/v1` / `MiniMax-M4`; OpenAI `https://api.openai.com/v1` / `gpt-4o-mini`; DeepSeek `https://api.deepseek.com/v1` / `deepseek-chat`; Gemini `https://generativelanguage.googleapis.com/v1beta` / `gemini-4-hydrogen`. Model and base URL are editable in settings.
 
 ## Export a profile and posts
 
